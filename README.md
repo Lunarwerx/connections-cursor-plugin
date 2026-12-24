@@ -1,5 +1,7 @@
 # Connections for Cursor, Grok Bot and Claude Code
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-lunarwerx-connections-cursor-plugin-f9a29fd8/badge.svg)](https://www.tensorblock.co/mcp/servers/github-lunarwerx-connections-cursor-plugin-f9a29fd8)
+
 Connections is an AI-first business platform: events with ticketing, contacts, the Deal Flow
 marketplace, notes and memory, and payments, reachable from any assistant through one hosted
 MCP server. This plugin adds that server to Cursor, Grok Bot and Claude Code. Nothing runs
